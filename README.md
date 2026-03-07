@@ -6,6 +6,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 A REST API serving a curated dataset of the world's most promising startups, filterable by industry, country, continent, funding status, and more.
+*[link here](https://startupplanet-production.up.railway.app/)*
 
 ## Index
 
@@ -147,5 +148,6 @@ The data layer was refactored to simulate a third-party API integration, making 
 ---
 
 ## License
+
 
 Feel free to use this for your own practice! **MIT** License.
