@@ -1,6 +1,13 @@
-import { startups } from '../data/data.js'
+import { fetchStartups } from '../services/startupService.js'
 
-export const getDataByPathParams = (req, res) => {
+export const getDataByPathParams = async (req, res) => {
+  let startups
+
+  try {
+    startups = await fetchStartups()
+  } catch (error) {
+    return res.status(503).json({ message: 'Startup data is currently unavailable. Please try again later.' })
+  }
 
   const { field, term } = req.params
 
